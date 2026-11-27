@@ -1,0 +1,28 @@
+#crew.shift-crew{color:#fff0df;background:linear-gradient(112deg,#291a35,#39243b 52%,#221c31);padding:clamp(45px,6vw,105px) clamp(18px,5vw,90px);isolation:isolate;--crew-tone:#ffc291}
+#crew[data-speaker=semen]{--crew-tone:#efadc8}
+.crew-shell{max-width:1550px;margin-inline:auto}
+.crew-topline{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #b79ba57a;padding:12px 0 clamp(17px,2vw,32px);font:650 11px/1.3 Arial,sans-serif;text-transform:uppercase;letter-spacing:.15em;color:#ecd4d6}
+.crew-spread{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);align-items:stretch;gap:clamp(24px,5vw,90px)}
+.crew-picture{margin:0;position:relative;overflow:hidden;min-height:clamp(490px,41vw,640px);border-radius:4px;background:#4c354c}
+.crew-portrait{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.crew-picture:after{content:"";position:absolute;inset:60% 0 0;pointer-events:none;background:linear-gradient(transparent,#251425a1)}
+.crew-picture figcaption{position:absolute;bottom:20px;left:20px;z-index:1;display:flex;align-items:center;gap:9px;font:600 13px/1.2 Arial,sans-serif;text-shadow:0 1px 4px #29192f}
+.crew-live{width:7px;height:7px;border-radius:50%;background:#ffc390}
+.crew-conversation{align-self:center;padding:10px 0}
+#crew .crew-conversation h2{font-family:Arial,Helvetica,sans-serif;font-size:clamp(54px,6.3vw,110px);font-weight:850;line-height:.97;letter-spacing:-.085em;margin:0 0 22px;color:#fff0df}
+#crew h2 span{color:var(--crew-tone)}
+.crew-choose,.crew-questions{display:flex;gap:8px;flex-wrap:wrap}
+.crew-choose button,.crew-questions button{font-family:inherit;cursor:pointer;min-height:42px;transition:background-color .2s,color .2s}
+.crew-choose button{border:1px solid #e9c8cf6b;color:#ffe6e4;background:transparent;border-radius:30px;padding:8px 19px;font-size:17px;font-weight:650}
+.crew-choose [aria-pressed=true]{color:#321f32;background:var(--crew-tone);border-color:var(--crew-tone)}
+.crew-job{margin:25px 0 8px;line-height:1.4;font-size:13px;color:#e3c5cc}
+.crew-speech{margin:0 0 20px;font-family:inherit;font-size:clamp(21px,2vw,34px);line-height:1.17;letter-spacing:-.04em;font-weight:580;max-width:29ch}
+.crew-questions button{display:inline-flex;align-items:center;border:1px solid #cfb0c070;background:#241d32;color:#fbe6df;border-radius:6px;font-weight:540;font-size:14px;padding:8px 12px;text-align:left}
+.crew-questions button[aria-pressed=true],.crew-questions button:hover{border-color:var(--crew-tone);color:var(--crew-tone)}
+.crew-service{display:inline-block;color:var(--crew-tone);font-size:15px;font-weight:650;margin-top:18px;text-underline-offset:5px;text-decoration:underline}
+.crew-service[hidden]{display:none}
+#crew :focus-visible{outline:3px solid #ffdd87;outline-offset:3px}
+@media(max-width:760px){.crew-spread{display:flex;flex-direction:column;gap:19px}.crew-picture{min-height:0;height:auto;aspect-ratio:1.24}.crew-portrait{object-position:center 34%}.crew-conversation{align-self:stretch;padding:0}.crew-speech{max-width:34ch;font-size:23px}.crew-topline{letter-spacing:.08em;font-size:9px}.crew-topline span:last-child{text-align:right}.crew-job{margin-top:18px}.crew-picture figcaption{left:13px;bottom:13px}#crew .crew-conversation h2{margin-bottom:15px}}
+@media(prefers-reduced-motion:reduce){.crew-choose button,.crew-questions button{transition:none}}
+#crew[data-speaker=nika] .crew-portrait{object-position:center 8%}
+#crew[data-speaker=semen] .crew-portrait{object-position:center 16%}
